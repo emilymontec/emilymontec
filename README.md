@@ -49,10 +49,9 @@ And learning about cloud computing, DevOps practices, and infrastructure automat
 <td valign="center">
 <div align="justify">
 
-I’m currently developing WithNothin, a social network for the tech community where creators, students, and experts share their actual process **—what they’re creating, what they’re learning, where they get stuck, and what questions they have—** rather than just showing off the polished end result.
+I’m currently developing **Assu**, an open-source system for the **automatic verification of bank transfers and receipt management**. It serves as a bridge between fintech platforms and banking networks by automating the **collection, validation, and standardization of bank transactions** across multiple institutions.
 
-It features a personalized feed based on your social network, project spaces and communities for collaboration, Q&A section with accepted answers and upvotes, moderation tools including blocking and reporting, and rule-based recommendations to meet new people and discover technologies.
-
+It resolves operational issues in payment verification workflows:<br> **no more manual receipt collection, outdated data, or fraud blind spots**.
 </div>
 </td>
 <!-- Image -->
