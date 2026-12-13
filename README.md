@@ -10,9 +10,9 @@
 <td valign="center">
 <div align="justify">
 
-I'm a **Software Developer** interested in backend development, full-stack applications, API design, and software architecture.
+I'm a **Software Developer** passionate about building applications, exploring new technologies, and designing software solutions. My interests include backend development, full-stack engineering, API design, and system architecture.
 
-I enjoy exploring technologies and turning ideas into practical solutions through clean, maintainable code.
+I enjoy tackling technical challenges, learning through hands-on projects, and transforming ideas into functional, scalable, and maintainable software.
 
 </div>
 </td>
@@ -44,9 +44,9 @@ I enjoy exploring technologies and turning ideas into practical solutions throug
 <td valign="center">
 <div align="justify">
 
-I'm building **[Connector](https://github.com/emilymontec/connector)**, a Python tool that connects multiple SQL and NoSQL databases within one application through a unified interface.
+I'm currently developing **[Connector](https://github.com/emilymontec/connector)**, a Python-based tool designed to integrate multiple SQL and NoSQL databases into a single application through a unified interface.
 
-It provides centralized connection management, database adapters, and consistent data operations, making it easier to work with different data sources without handling each engine separately.
+It simplifies database management with independent adapters, centralized connections, and consistent data operations, allowing applications to interact with different database engines without complex integrations.
 
 </div>
 </td>
