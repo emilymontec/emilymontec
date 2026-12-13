@@ -10,9 +10,9 @@
 <td valign="center">
 <div align="justify">
 
-I'm a **Software Developer** passionate about building applications, exploring new technologies, and designing software solutions. My interests include backend development, full-stack engineering, API design, and system architecture.
+I'm a **Software Developer** passionate about building applications, exploring new technologies, and designing solid software solutions. **I enjoy working across the backend and full-stack spectrum, with a strong interest in API design and system architecture**.
 
-I enjoy tackling technical challenges, learning through hands-on projects, and transforming ideas into functional, scalable, and maintainable software.
+I like tackling technical challenges, learning by doing through hands-on projects, and turning ideas into functional, scalable, and maintainable software — code that not only works, but is built to last and grow.
 
 </div>
 </td>
@@ -44,9 +44,9 @@ I enjoy tackling technical challenges, learning through hands-on projects, and t
 <td valign="center">
 <div align="justify">
 
-I'm currently developing **[Connector](https://github.com/emilymontec/connector)**, a Python-based tool designed to integrate multiple SQL and NoSQL databases into a single application through a unified interface.
+I'm currently developing **Connector** a **Python-based library that unifies multiple SQL and NoSQL databases (like PostgreSQL, MySQL, MongoDB and more) behind a single, consistent interface**.
 
-It simplifies database management with independent adapters, centralized connections, and consistent data operations, allowing applications to interact with different database engines without complex integrations.
+It handles database management through independent adapters, centralized connections, and reliable data operations — including retry logic and the Saga pattern for distributed transactions — so applications can work with different database engines without dealing with complex, engine-specific integrations.
 
 </div>
 </td>
