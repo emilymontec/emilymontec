@@ -10,11 +10,9 @@
 <td valign="center">
 <div align="justify">
 
-I'm a **Software Developer** focused on designing and building scalable software solutions, with experience across backend development, full-stack applications, API design, and system architecture.
+I'm a **Software Developer** interested in backend development, full-stack applications, API design, and software architecture.
 
-I enjoy turning ideas into functional products, exploring different technologies, and solving real-world problems through software engineering.
-
-Currently developing **Connector**, a database integration tool focused on bringing multiple SQL and NoSQL engines into a single application through a unified interface. I'm also exploring software architecture, infrastructure, and the engineering practices behind reliable developer tools.
+I enjoy exploring technologies and turning ideas into practical solutions through clean, maintainable code.
 
 </div>
 </td>
@@ -46,11 +44,9 @@ Currently developing **Connector**, a database integration tool focused on bring
 <td valign="center">
 <div align="justify">
 
-I'm currently building **[Connector](https://github.com/emilymontec/connector)**, a Python-based tool that brings multiple databases into one application through a unified interface. It is designed to simplify data access across SQL and NoSQL engines, reducing the need to handle each database with a different implementation.
+I'm building **[Connector](https://github.com/emilymontec/connector)**, a Python tool that connects multiple SQL and NoSQL databases within one application through a unified interface.
 
-The project includes database adapters, centralized connection management, a shared query interface, and features focused on security, performance, resilience, and observability. It explores how applications can work with different data sources while keeping their data-access layer consistent.
-
-My goal is to build software that goes beyond implementation: products with clear architecture, maintainable code, practical functionality, and room to grow.
+It provides centralized connection management, database adapters, and consistent data operations, making it easier to work with different data sources without handling each engine separately.
 
 </div>
 </td>
