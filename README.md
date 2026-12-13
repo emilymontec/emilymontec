@@ -14,7 +14,7 @@ I'm a **Software Developer** focused on designing and building scalable software
 
 I enjoy turning ideas into functional products, exploring different technologies, and solving real-world problems through software engineering.
 
-Currently building and refining independent software projects, exploring AI-powered tools, and strengthening my knowledge of system design, infrastructure, and software quality.
+Currently developing **Connector**, a database integration tool focused on bringing multiple SQL and NoSQL engines into a single application through a unified interface. I'm also exploring software architecture, infrastructure, and the engineering practices behind reliable developer tools.
 
 </div>
 </td>
@@ -46,9 +46,9 @@ Currently building and refining independent software projects, exploring AI-powe
 <td valign="center">
 <div align="justify">
 
-I'm currently focused on **H.I.S.DATA**, a hospital information system designed to organize and manage healthcare-related processes through a modular software architecture.
+I'm currently building **[Connector](https://github.com/emilymontec/connector)**, a Python-based tool that brings multiple databases into one application through a unified interface. It is designed to simplify data access across SQL and NoSQL engines, reducing the need to handle each database with a different implementation.
 
-I also work on independent projects involving developer tools, business intelligence, automation, and AI-powered applications.
+The project includes database adapters, centralized connection management, a shared query interface, and features focused on security, performance, resilience, and observability. It explores how applications can work with different data sources while keeping their data-access layer consistent.
 
 My goal is to build software that goes beyond implementation: products with clear architecture, maintainable code, practical functionality, and room to grow.
 
@@ -84,7 +84,7 @@ My goal is to build software that goes beyond implementation: products with clea
 <td valign="center" width="33%">
 <div align="center">
 
-<img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=emilymontec&repo=hisdata&theme=dark&bg_color=fff&title_color=92404b&text_color=92404b&hide_border=true&icon_color=92404b" />
+<img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=emilymontec&repo=connector&theme=dark&bg_color=fff&title_color=92404b&text_color=92404b&hide_border=true&icon_color=92404b" />
 
 <img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=emilymontec&repo=fallout&theme=dark&bg_color=fff&title_color=92404b&text_color=92404b&hide_border=true&icon_color=92404b" />
 
