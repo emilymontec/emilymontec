@@ -80,7 +80,7 @@ It handles database management through independent adapters, centralized connect
 <td valign="center" width="33%">
 <div align="center">
 
-<img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=emilymontec&repo=connector&theme=dark&bg_color=fff&title_color=92404b&text_color=92404b&hide_border=true&icon_color=92404b" />
+<img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=emilymontec&repo=oneconnector&theme=dark&bg_color=fff&title_color=92404b&text_color=92404b&hide_border=true&icon_color=92404b" />
 
 <img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=emilymontec&repo=fallout&theme=dark&bg_color=fff&title_color=92404b&text_color=92404b&hide_border=true&icon_color=92404b" />
 
