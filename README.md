@@ -44,7 +44,7 @@ I like tackling technical challenges, learning by doing through hands-on project
 <td valign="center">
 <div align="justify">
 
-I'm currently developing **Connector** a **Python-based library that unifies multiple SQL and NoSQL databases (like PostgreSQL, MySQL, MongoDB and more) behind a single, consistent interface**.
+I'm currently developing **OneConnector** a **Python-based library that unifies multiple SQL and NoSQL databases (like PostgreSQL, MySQL, MongoDB and more) behind a single, consistent interface**.
 
 It handles database management through independent adapters, centralized connections, and reliable data operations — including retry logic and the Saga pattern for distributed transactions — so applications can work with different database engines without dealing with complex, engine-specific integrations.
 
